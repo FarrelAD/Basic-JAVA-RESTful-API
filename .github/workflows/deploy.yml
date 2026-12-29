@@ -33,7 +33,7 @@ jobs:
       - name: Build Fat JAR
         run: mvn clean package -DskipTests
       - name: Upload Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: deployment-jar
           path: target/basic-web-server-1.0-SNAPSHOT.jar
